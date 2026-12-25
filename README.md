@@ -1,8 +1,8 @@
-# 🏆 PM2.5 Air Quality Prediction — Rank #1 Solution
+# PM2.5 Air Quality Prediction — Rank #1 Solution
 
 ---
 
-## 📌 Competition Overview
+## Competition Overview
 
 The goal was to predict daily **PM2.5 particulate matter concentration** (µg/m³) for 179 cities across the globe — cities that were **completely unseen during training**. This made generalization the central challenge rather than raw predictive power.
 
@@ -41,7 +41,7 @@ y_train = np.sqrt(train['target'])    # OOF raw RMSE: 25.93
 
 ---
 
-## 🔧 Solution Pipeline
+## Solution Pipeline
 
 ### 1. Feature Engineering
 
@@ -90,7 +90,7 @@ Predictions reversed with `pred² → PM2.5`.
 
 ---
 
-## 📈 Experiment History
+## Experiment History
 
 | Version | Change | CV RMSE (raw) | LB RMSE |
 |---------|--------|---------------|---------|
@@ -117,7 +117,7 @@ pm25-air-quality-prediction/
 
 ---
 
-## 🛠️ Requirements
+## Requirements
 
 ```
 pandas
@@ -134,7 +134,7 @@ pip install pandas numpy scikit-learn lightgbm matplotlib
 
 ---
 
-## 🚀 How to Reproduce
+## How to Reproduce
 
 1. Clone the repo and download the data from Zindi
 2. Place `Train.csv`, `Test.csv`, `SampleSubmission.csv` in the root directory
@@ -143,7 +143,7 @@ pip install pandas numpy scikit-learn lightgbm matplotlib
 
 ---
 
-## 📚 Data Sources
+## Data Sources
 
 - **Competition:** [Zindi — University Hackathon by Olabisi Onabanjo University](https://zindi.africa)
 - **Weather data:** [NOAA GFS 0.25°](https://developers.google.com/earth-engine/datasets/catalog/NOAA_GFS0P25)
